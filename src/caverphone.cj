@@ -5,7 +5,7 @@ import std.fs.*
 import encoding.json.*
 import serialization.serialization.*
 
-public func replaceString(word: String, regex: String, targetStr: String):String {
+func replaceString(word: String, regex: String, targetStr: String):String {
     var r = Regex(regex);
     var m = Matcher(r, word);
     return m.replaceAll(targetStr);
@@ -96,17 +96,5 @@ class Person <: Serializable<Person> {
 }
 
 main(): Int64 {
-    // let bytes = File.readFrom("D:\\code\\Cangjie\\caverphone\\src\\testdata.json")
-    // let a = String.fromUtf8(bytes)
-    // let json = JsonValue.fromStr(a)
-    // let arr = json.asArray()
-
-    // for (i in 0..arr.size()){
-    //     var dm = DataModel.fromJson(arr[i])
-    //     var A = Person.deserialize(dm)
-    //     if (caverphone(A.input) != A.expected){
-    //         print("NOT EQUAL")
-    //     }
-    // }
     return 0
 }

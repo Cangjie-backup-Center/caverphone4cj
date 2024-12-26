@@ -1,37 +1,7 @@
-# [版本号(例如：0.0.2)]
+# [0.0.1]
 
 ## Feature
 
-+ Feature1
-+ Feature2
-
-## Bugfix
-
-+ Bugfix1
-+ Bugfix2
-
-## Remove
-
-+ Remove interface/API1
-+ Remove interface/API2
-+ Remove interface/API3
++ 支持将英文单词转换为数字字符串，用于比较英文单词发音相似度。
 
 <br>
-
-# [版本号(例如：0.0.1)]
-
-## Feature
-
-+ Feature1
-+ Feature2
-
-## Bugfix
-
-+ Bugfix1
-+ Bugfix2
-
-## Remove
-
-+ Remove interface/API1
-+ Remove interface/API2
-+ Remove interface/API3
