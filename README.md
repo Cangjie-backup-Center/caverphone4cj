@@ -59,7 +59,7 @@ main() {
 
 
 ## 开源协议
-[ISC License](./LICENSE)
+[ISC License](https://gitcode.com/Cangjie-TPC/caverphone4cj/blob/develop/LICENSE)
 
 ## 参与贡献
 
